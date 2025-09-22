@@ -1,4 +1,5 @@
 //ScreenShot+Record Applet By Infektedpc
+//
 const Applet = imports.ui.applet;
 const PopupMenu = imports.ui.popupMenu;
 const Util = imports.misc.util;
