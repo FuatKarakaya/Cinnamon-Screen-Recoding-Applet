@@ -1,4 +1,4 @@
-//ScreenShot+Record Applet By Infektedpc
+//ScreenShot+Record Applet Forked From Infektedpc By Karakaya
 //
 const Applet = imports.ui.applet;
 const PopupMenu = imports.ui.popupMenu;
